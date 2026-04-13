@@ -68,3 +68,4 @@ To align with the Swahili/English/Sheng/Kenyan-language version:
 3. Retrain from the web interface
 
 The pipeline remains the same.
+# Language-Detector
