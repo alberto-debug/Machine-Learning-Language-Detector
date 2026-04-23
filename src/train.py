@@ -32,10 +32,18 @@ class TrainingResult:
 
 
 def _build_models() -> dict:
+    """
+    Build classification models for language identification.
+    
+    Models included:
+    1. Logistic Regression - linear model with good baseline performance
+    2. Naive Bayes - probabilistic model assuming feature independence
+    3. Linear SVC - support vector machine for classification
+    """
     return {
         "LogisticRegression": LogisticRegression(max_iter=1000),
         "NaiveBayes": MultinomialNB(),
-        "LinearSVC": LinearSVC(),
+        "LinearSVC": LinearSVC(max_iter=2000),
     }
 
 
